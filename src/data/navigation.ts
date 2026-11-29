@@ -26,7 +26,6 @@ export const footerExtraNav: NavItem[] = [{ key: "faq", href: "/faq" }];
  */
 export const comingSoonPages: { slug: string; key: keyof Dictionary["nav"] }[] = [
   { slug: "products", key: "products" },
-  { slug: "our-farm", key: "farm" },
   { slug: "subscribe", key: "subscribe" },
   { slug: "recipes", key: "recipes" },
   { slug: "contact", key: "contact" },

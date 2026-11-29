@@ -6,7 +6,7 @@ type Variant = "primary" | "outline" | "gold" | "whatsapp" | "ghost";
 type Size = "sm" | "md" | "lg";
 
 const base =
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg font-semibold tracking-[0.01em] transition-colors duration-200 disabled:pointer-events-none disabled:opacity-60";
+  "inline-flex items-center justify-center gap-2 rounded-lg font-semibold tracking-[0.01em] transition-colors duration-200 disabled:pointer-events-none disabled:opacity-60";
 
 const variants: Record<Variant, string> = {
   primary: "bg-navy text-white shadow-softer hover:bg-navy-900",
@@ -26,13 +26,23 @@ export function buttonClasses(
   variant: Variant = "primary",
   size: Size = "md",
   className?: string,
+  /** Allow the label to wrap onto two lines (long Tamil labels on small phones) */
+  wrap = false,
 ): string {
-  return cn(base, variants[variant], sizes[size], className);
+  return cn(
+    base,
+    wrap ? "text-center" : "whitespace-nowrap",
+    variants[variant],
+    sizes[size],
+    className,
+  );
 }
 
 interface CommonProps {
   variant?: Variant;
   size?: Size;
+  /** Let a long label wrap instead of staying on one line */
+  wrap?: boolean;
   className?: string;
   children: ReactNode;
 }
@@ -47,13 +57,14 @@ type ButtonLinkProps = CommonProps &
 export function ButtonLink({
   variant,
   size,
+  wrap,
   className,
   external,
   href,
   children,
   ...props
 }: ButtonLinkProps) {
-  const classes = buttonClasses(variant, size, className);
+  const classes = buttonClasses(variant, size, className, wrap);
   if (external) {
     return (
       <a
@@ -79,13 +90,18 @@ type ButtonProps = CommonProps & Omit<ComponentPropsWithoutRef<"button">, "class
 export function Button({
   variant,
   size,
+  wrap,
   className,
   type = "button",
   children,
   ...props
 }: ButtonProps) {
   return (
-    <button type={type} className={buttonClasses(variant, size, className)} {...props}>
+    <button
+      type={type}
+      className={buttonClasses(variant, size, className, wrap)}
+      {...props}
+    >
       {children}
     </button>
   );

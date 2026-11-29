@@ -34,6 +34,7 @@ export async function CtaBand({ title, text }: { title: string; text: string }) 
             external
             variant="gold"
             size="lg"
+            wrap
           >
             <WhatsAppIcon size={20} />
             {t.common.tryFreeSample}
@@ -41,6 +42,7 @@ export async function CtaBand({ title, text }: { title: string; text: string }) 
           <ButtonLink
             href={localizedHref(locale, "/subscribe")}
             size="lg"
+            wrap
             className="border border-cream/60 bg-transparent hover:bg-cream hover:text-navy"
           >
             {t.common.subscribeNow}

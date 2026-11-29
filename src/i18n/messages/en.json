@@ -285,6 +285,14 @@
       "ghee": {
         "alt": "Traditional ghee making",
         "placeholder": "Ghee making – replace"
+      },
+      "feeding": {
+        "alt": "Cows being fed green fodder",
+        "placeholder": "Feeding time – replace"
+      },
+      "cooling": {
+        "alt": "Milk being chilled",
+        "placeholder": "Milk chilling – replace"
       }
     }
   },
@@ -425,6 +433,118 @@
     "cta": {
       "title": "Come taste the difference",
       "text": "Start with a free sample bottle, or set up a subscription and get fresh milk at your door every morning."
+    }
+  },
+  "farm": {
+    "meta": {
+      "title": "Our farm",
+      "description": "Take a look inside our farm: how we care for our native cows, how milk travels from our farm to your door, and how to book a visit."
+    },
+    "hero": {
+      "eyebrow": "Our farm",
+      "title": "Where your milk begins",
+      "lead": "Meet our cows, see how we look after them, and follow your milk from the morning milking to your doorstep. You're welcome to come and see it for yourself.",
+      "imagePlaceholder": "Farm photo – replace",
+      "imageAlt": "Our farm and cows",
+      "bookVisit": "Book a farm visit"
+    },
+    "care": {
+      "eyebrow": "Cow care",
+      "title": "How we care for our cows",
+      "intro": "Happy, healthy cows give good milk. Here's how we look after ours.",
+      "items": {
+        "feed": {
+          "title": "Good, simple food",
+          "text": "Green fodder and clean drinking water, every day."
+        },
+        "grazing": {
+          "title": "Time outdoors",
+          "text": "Our cows graze in open fields every day, the way they always have."
+        },
+        "shelter": {
+          "title": "A clean, airy shed",
+          "text": "A clean, airy shed with shade and room to rest through the hot Chettinad afternoons."
+        },
+        "vetCare": {
+          "title": "Regular vet care",
+          "text": "A vet checks our cows regularly. A cow that's unwell rests until she's better, and her milk is kept aside."
+        }
+      }
+    },
+    "journey": {
+      "eyebrow": "Farm to your door",
+      "title": "From our farm to your door",
+      "intro": "Every bottle takes the same short, careful journey – usually within a few hours.",
+      "deliveryWindow": "Bottles reach your doorstep between {time}.",
+      "steps": {
+        "milking": {
+          "title": "Milking",
+          "text": "Our cows are milked early every morning, with clean hands and clean vessels."
+        },
+        "cooling": {
+          "title": "Cooling",
+          "text": "The milk is chilled straight after milking to keep it fresh."
+        },
+        "bottling": {
+          "title": "Bottling",
+          "text": "It's filled into clean, reusable glass bottles and sealed."
+        },
+        "delivery": {
+          "title": "Delivery",
+          "text": "Bottles reach your doorstep in the early morning."
+        }
+      }
+    },
+    "hygiene": {
+      "eyebrow": "Hygiene & quality",
+      "title": "Clean at every step",
+      "licence": "FSSAI licence no. {number}",
+      "items": {
+        "nothingAdded": "Nothing added – no preservatives, no thickeners, no water.",
+        "chilled": "Milk is chilled straight after milking.",
+        "glass": "Clean, reusable glass bottles.",
+        "handling": "Clean sheds and careful, hygienic handling from udder to doorstep.",
+        "sterilised": "Bottles are washed and sterilised before every fill.",
+        "tested": "Milk is tested regularly for quality.",
+        "staffHealth": "Everyone who handles milk follows strict hygiene and health checks."
+      }
+    },
+    "visit": {
+      "eyebrow": "Visit us",
+      "title": "Book a farm visit",
+      "intro": "Come and meet our cows and see where your milk comes from. Tell us when you'd like to come, and we'll confirm the time with you on WhatsApp.",
+      "fields": {
+        "name": "Your name",
+        "phone": "Mobile number",
+        "date": "Preferred date",
+        "people": "Number of people",
+        "message": "Message"
+      },
+      "optional": "optional",
+      "hints": {
+        "phone": "10-digit mobile number",
+        "date": "Any date from tomorrow",
+        "people": "1 to {max} people",
+        "message": "Anything we should know? e.g. a preferred time, or if children are coming"
+      },
+      "errors": {
+        "summary": "Please check the highlighted fields.",
+        "name": "Please enter your name.",
+        "phone": "Please enter a valid 10-digit mobile number.",
+        "dateRequired": "Please choose a date.",
+        "dateFuture": "Please choose a date from tomorrow onwards.",
+        "people": "Please enter a number from 1 to {max}.",
+        "message": "Please keep your message a little shorter."
+      },
+      "submit": "Send request on WhatsApp",
+      "note": "This opens WhatsApp with your details filled in – nothing is sent until you press send there.",
+      "whatsappTitle": "Hello Sri Chettinadu Kamadhenu Dairy Farm, I'd like to book a farm visit.",
+      "success": {
+        "title": "Almost done!",
+        "text": "WhatsApp should now be open with your request. Just press send, and we'll reply to confirm your visit.",
+        "again": "Open WhatsApp again",
+        "another": "Book another visit"
+      }
     }
   },
   "comingSoon": {

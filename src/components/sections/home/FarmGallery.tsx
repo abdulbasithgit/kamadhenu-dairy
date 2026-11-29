@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeftIcon, ChevronRightIcon, CloseIcon } from "@/components/icons";
 import { Placeholder } from "@/components/ui/Placeholder";
-import { Section } from "@/components/ui/Section";
+import { Section, type SectionTone } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { gallery, type GalleryItem } from "@/data/home";
 import { format } from "@/i18n/format";
@@ -18,12 +18,24 @@ const shapeClass: Record<GalleryItem["shape"], string> = {
   wide: "aspect-[4/3]",
 };
 
-/** Masonry grid (CSS columns) + accessible lightbox using native <dialog>. */
-export function FarmGallery() {
+/**
+ * Masonry grid (CSS columns) + accessible lightbox using native <dialog>.
+ * Data-driven: pass `items` (captions come from gallery.items in the JSON files).
+ * Used on Home (default items) and on Our Farm (src/data/farm.ts → farmGallery).
+ */
+export function FarmGallery({
+  items = gallery,
+  tone,
+  titleId = "gallery-title",
+}: {
+  items?: GalleryItem[];
+  tone?: SectionTone;
+  titleId?: string;
+}) {
   const { t } = useI18n();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState<number | null>(null);
-  const count = gallery.length;
+  const count = items.length;
 
   const photo = (item: GalleryItem, sizes: string) => {
     const copy = t.gallery.items[item.id];
@@ -65,19 +77,19 @@ export function FarmGallery() {
     };
   }, [open, step]);
 
-  const current = open === null ? null : gallery[open];
+  const current = open === null ? null : items[open];
 
   return (
-    <Section labelledBy="gallery-title">
+    <Section tone={tone} labelledBy={titleId}>
       <SectionHeading
-        id="gallery-title"
+        id={titleId}
         eyebrow={t.gallery.eyebrow}
         title={t.gallery.title}
         intro={t.gallery.intro}
       />
 
       <ul className="mt-12 columns-2 gap-3 sm:gap-4 md:columns-3 lg:columns-4">
-        {gallery.map((item, i) => (
+        {items.map((item, i) => (
           <li key={item.id} className="mb-3 break-inside-avoid sm:mb-4">
             <button
               type="button"

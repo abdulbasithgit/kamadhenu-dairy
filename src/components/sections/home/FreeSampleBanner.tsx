@@ -37,6 +37,7 @@ export async function FreeSampleBanner() {
                 external
                 variant="gold"
                 size="lg"
+                wrap
               >
                 <WhatsAppIcon size={20} />
                 {t.sample.request}
@@ -44,6 +45,7 @@ export async function FreeSampleBanner() {
               <ButtonLink
                 href={localizedHref(locale, "/subscribe")}
                 size="lg"
+                wrap
                 className="border border-cream/60 bg-transparent hover:bg-cream hover:text-navy"
               >
                 {t.sample.plans}

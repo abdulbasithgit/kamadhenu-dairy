@@ -294,3 +294,46 @@ export function GiftIcon(props: IconProps) {
     </Svg>
   );
 }
+
+/** Cow shed / shelter */
+export function ShedIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M3,10.5 12,4 21,10.5" />
+      <path d="M5,9v11.5h14V9" />
+      <path d="M9.5,20.5v-6h5v6M9.5,14.5l5,6M14.5,14.5l-5,6" />
+    </Svg>
+  );
+}
+
+/** Vet care */
+export function StethoscopeIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M6,3.5H5v5a4,4 0 0 0 8,0v-5h-1" />
+      <path d="M9,12.5v2a5,5 0 0 0 10,0v-2" />
+      <circle cx="19" cy="10.5" r="2" />
+    </Svg>
+  );
+}
+
+/** Chilling / cooling */
+export function SnowflakeIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M12,2.5v19M3.8,7.25l16.4,9.5M3.8,16.75l16.4-9.5" />
+      <path d="M9.5,4.5 12,7l2.5-2.5M9.5,19.5 12,17l2.5,2.5" />
+    </Svg>
+  );
+}
+
+/** Milk pail – milking */
+export function PailIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M5,8.5h14l-1.5,11a1.5,1.5 0 0 1-1.5,1.3H8a1.5,1.5 0 0 1-1.5-1.3z" />
+      <path d="M5,8.5a7,7 0 0 1 14,0" />
+      <path d="M7.5,12.5h9" />
+    </Svg>
+  );
+}

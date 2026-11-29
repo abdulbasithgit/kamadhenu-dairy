@@ -35,7 +35,7 @@ export function PageHero({
       className="border-b border-gold/30 bg-athangudi rich:bg-athangudi-forest"
     >
       <Container className="grid items-center gap-8 py-10 sm:py-14 md:grid-cols-[1.4fr_1fr] md:gap-12 lg:py-16">
-        <div>
+        <div className="min-w-0">
           <p className="mb-3 flex items-center gap-2 text-caption font-semibold tracking-[0.18em] text-gold-700 uppercase rich:text-gold-300 ta:text-sm">
             <LeafAccent className="rich:text-sage-300" />
             {eyebrow}
