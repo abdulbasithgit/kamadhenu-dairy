@@ -43,14 +43,15 @@ const PAGES = [
       "stats",
       "reviews",
       "certs",
-      "delivery",
       "sample",
     ],
   ],
   ["Home + About", ["ethos"]],
   ["Home + Our Farm", ["gallery"]],
+  ["Home + Contact (delivery areas)", ["delivery"]],
   ["About", ["about"]],
   ["Our Farm", ["farm"]],
+  ["Contact", ["contact"]],
   ["Coming soon, 404 and language redirect", ["comingSoon", "notFound", "redirect"]],
 ];
 const pageOf = new Map(

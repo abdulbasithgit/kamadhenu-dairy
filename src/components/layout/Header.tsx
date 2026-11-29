@@ -77,8 +77,15 @@ export function Header() {
         {/* Thin gold double rule – Chettinad trim */}
         <div aria-hidden="true" className="h-1 border-b border-gold/60 bg-navy" />
 
-        <Container className="flex h-18 items-center justify-between gap-3 lg:h-20 xl:gap-2 2xl:gap-3">
-          <Logo {...logoProps} preload singleLineName size={52} className="min-w-0" />
+        <Container className="flex h-18 items-center justify-between gap-3 max-[359px]:gap-2 lg:h-20 xl:gap-2 2xl:gap-3">
+          <Logo
+            {...logoProps}
+            preload
+            singleLineName
+            compactBelow360
+            size={52}
+            className="min-w-0"
+          />
 
           {/* Desktop navigation */}
           <nav aria-label={t.nav.mainLabel} className={desktopNav}>

@@ -1,7 +1,15 @@
 "use client";
 
-import { useId, useState, useSyncExternalStore, type ReactNode } from "react";
-import { CheckIcon, WhatsAppIcon } from "@/components/icons";
+import { useId, useState, useSyncExternalStore } from "react";
+import {
+  FormErrorSummary,
+  FormField,
+  FormSuccess,
+  Honeypot,
+  honeypotFilled,
+  inputClass,
+} from "@/components/forms/FormParts";
+import { WhatsAppIcon } from "@/components/icons";
 import { Button } from "@/components/ui/Button";
 import { visitForm } from "@/data/farm";
 import { format } from "@/i18n/format";
@@ -18,9 +26,6 @@ type Field = "name" | "phone" | "date" | "people" | "message";
 type Errors = Partial<Record<Field, string>>;
 
 const subscribeNoop = () => () => {};
-
-const inputClass =
-  "block w-full min-h-12 rounded-lg border bg-white px-4 py-2.5 text-base text-ink placeholder:text-ink-muted/70 focus:border-navy aria-[invalid=true]:border-red-700";
 
 /**
  * Farm visit request: validated on the client (10-digit mobile, future date),
@@ -67,7 +72,7 @@ export function FarmVisitForm() {
     const data = new FormData(form);
 
     // Honeypot: real visitors never see or fill this field
-    if (String(data.get("company") ?? "").trim() !== "") {
+    if (honeypotFilled(data)) {
       form.reset();
       setSentHref("");
       return;
@@ -105,36 +110,14 @@ export function FarmVisitForm() {
 
   if (sentHref !== null) {
     return (
-      <div
-        role="status"
-        className="rounded-lg border border-leaf/40 bg-sage-50 p-6 text-center sm:p-8"
-      >
-        <span className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-leaf-700 text-white">
-          <CheckIcon size={26} />
-        </span>
-        <h3 className="text-subhead ta:text-xl">{copy.success.title}</h3>
-        <p className="mt-2 text-body text-ink-muted ta:text-base">{copy.success.text}</p>
-        <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-          {sentHref && (
-            <a
-              href={sentHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 font-semibold text-navy underline decoration-gold underline-offset-4 hover:text-gold-700"
-            >
-              <WhatsAppIcon size={18} />
-              {copy.success.again}
-            </a>
-          )}
-          <button
-            type="button"
-            onClick={() => setSentHref(null)}
-            className="font-semibold text-navy underline decoration-gold underline-offset-4 hover:text-gold-700"
-          >
-            {copy.success.another}
-          </button>
-        </div>
-      </div>
+      <FormSuccess
+        title={copy.success.title}
+        text={copy.success.text}
+        againLabel={copy.success.again}
+        anotherLabel={copy.success.another}
+        href={sentHref}
+        onAnother={() => setSentHref(null)}
+      />
     );
   }
 
@@ -148,14 +131,7 @@ export function FarmVisitForm() {
       className="relative rounded-lg border border-gold bg-cream-50 p-1.5 shadow-soft"
     >
       <div className="rounded-md border border-gold-300 p-5 sm:p-8">
-        {errorCount > 0 && (
-          <p
-            role="alert"
-            className="mb-5 rounded-lg border border-red-700/40 bg-red-50 px-4 py-2 text-sm font-semibold text-red-800"
-          >
-            {copy.errors.summary}
-          </p>
-        )}
+        {errorCount > 0 && <FormErrorSummary>{copy.errors.summary}</FormErrorSummary>}
 
         <div className="grid gap-5 sm:grid-cols-2">
           <FormField id={idFor("name")} label={copy.fields.name} error={errors.name}>
@@ -168,7 +144,7 @@ export function FarmVisitForm() {
               maxLength={80}
               aria-invalid={!!errors.name}
               aria-describedby={errors.name ? `${idFor("name")}-error` : undefined}
-              className={cn(inputClass, "border-gold/70")}
+              className={inputClass}
             />
           </FormField>
 
@@ -189,7 +165,7 @@ export function FarmVisitForm() {
               placeholder="98765 43210"
               aria-invalid={!!errors.phone}
               aria-describedby={`${idFor("phone")}-hint${errors.phone ? ` ${idFor("phone")}-error` : ""}`}
-              className={cn(inputClass, "border-gold/70 tracking-wide")}
+              className={cn(inputClass, "tracking-wide")}
             />
           </FormField>
 
@@ -207,7 +183,7 @@ export function FarmVisitForm() {
               min={minDate}
               aria-invalid={!!errors.date}
               aria-describedby={`${idFor("date")}-hint${errors.date ? ` ${idFor("date")}-error` : ""}`}
-              className={cn(inputClass, "border-gold/70")}
+              className={inputClass}
             />
           </FormField>
 
@@ -228,7 +204,7 @@ export function FarmVisitForm() {
               defaultValue={2}
               aria-invalid={!!errors.people}
               aria-describedby={`${idFor("people")}-hint${errors.people ? ` ${idFor("people")}-error` : ""}`}
-              className={cn(inputClass, "border-gold/70")}
+              className={inputClass}
             />
           </FormField>
 
@@ -247,25 +223,12 @@ export function FarmVisitForm() {
               placeholder={copy.hints.message}
               aria-invalid={!!errors.message}
               aria-describedby={errors.message ? `${idFor("message")}-error` : undefined}
-              className={cn(inputClass, "resize-y border-gold/70")}
+              className={cn(inputClass, "resize-y")}
             />
           </FormField>
         </div>
 
-        {/* Honeypot – hidden from people and screen readers; bots tend to fill it */}
-        <div
-          aria-hidden="true"
-          className="absolute -left-[9999px] h-px w-px overflow-hidden"
-        >
-          <label htmlFor={`${uid}-company`}>Company</label>
-          <input
-            id={`${uid}-company`}
-            name="company"
-            type="text"
-            tabIndex={-1}
-            autoComplete="off"
-          />
-        </div>
+        <Honeypot id={`${uid}-company`} />
 
         <div className="mt-7 flex flex-col items-start gap-3">
           <Button
@@ -284,45 +247,5 @@ export function FarmVisitForm() {
         </div>
       </div>
     </form>
-  );
-}
-
-function FormField({
-  id,
-  label,
-  hint,
-  optional,
-  error,
-  className,
-  children,
-}: {
-  id: string;
-  label: string;
-  hint?: string;
-  optional?: string;
-  error?: string;
-  className?: string;
-  children: ReactNode;
-}) {
-  return (
-    <div className={className}>
-      <label htmlFor={id} className="mb-1.5 block text-sm font-semibold text-navy">
-        {label}
-        {optional && (
-          <span className="ml-1 font-normal text-ink-muted">({optional})</span>
-        )}
-      </label>
-      {children}
-      {hint && (
-        <p id={`${id}-hint`} className="mt-1 text-caption text-ink-muted ta:text-sm">
-          {hint}
-        </p>
-      )}
-      {error && (
-        <p id={`${id}-error`} className="mt-1 text-sm font-semibold text-red-800">
-          {error}
-        </p>
-      )}
-    </div>
   );
 }

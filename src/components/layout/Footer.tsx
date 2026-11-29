@@ -18,7 +18,13 @@ import { site, type SocialPlatform } from "@/data/site";
 import { localizedHref } from "@/i18n/config";
 import { format, formatOpeningHours, formatTimeRange } from "@/i18n/format";
 import { getI18n } from "@/i18n/server";
-import { isSet, mailtoHref, telHref, whatsappHref } from "@/lib/contact";
+import {
+  addressLines as getAddressLines,
+  isSet,
+  mailtoHref,
+  telHref,
+  whatsappHref,
+} from "@/lib/contact";
 
 /** Platform names are brand names – the same in every language. */
 const socialIcons: Record<
@@ -45,13 +51,7 @@ export async function Footer() {
   const socials = (Object.entries(site.social) as [SocialPlatform, string][]).filter(
     ([, url]) => isSet(url),
   );
-  const addressLines = isSet(address.line1)
-    ? [
-        address.line1,
-        [address.line2, address.district].filter(isSet).join(", "),
-        [address.state, address.postalCode].filter(isSet).join(" – "),
-      ].filter(isSet)
-    : [];
+  const addressLines = getAddressLines(address);
   const deliveryTime = formatTimeRange(locale, hours.delivery.from, hours.delivery.to);
   const businessHours = hours.business.map((h) => formatOpeningHours(locale, h, t.days));
 

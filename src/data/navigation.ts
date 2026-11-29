@@ -28,7 +28,6 @@ export const comingSoonPages: { slug: string; key: keyof Dictionary["nav"] }[] =
   { slug: "products", key: "products" },
   { slug: "subscribe", key: "subscribe" },
   { slug: "recipes", key: "recipes" },
-  { slug: "contact", key: "contact" },
   { slug: "faq", key: "faq" },
 ];
 

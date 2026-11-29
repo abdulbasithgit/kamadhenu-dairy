@@ -41,7 +41,9 @@ export function LanguageToggle({
       }}
       className={cn(
         "inline-flex items-center justify-center gap-1.5 rounded-lg border border-gold/60 font-semibold whitespace-nowrap text-navy transition-colors hover:bg-gold-100",
-        size === "sm" ? "h-11 px-3 text-sm" : "h-12 w-full px-4 text-base",
+        size === "sm"
+          ? "h-11 px-3 text-sm max-[359px]:px-2.5"
+          : "h-12 w-full px-4 text-base",
         className,
       )}
     >
@@ -54,7 +56,7 @@ export function LanguageToggle({
         strokeWidth="1.75"
         aria-hidden="true"
         // hidden on 1280–1535px desktops, where the header is tightest
-        className={size === "sm" ? "xl:max-2xl:hidden" : undefined}
+        className={size === "sm" ? "max-[359px]:hidden xl:max-2xl:hidden" : undefined}
       >
         <circle cx="12" cy="12" r="9" />
         <path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z" />

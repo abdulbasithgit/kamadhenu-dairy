@@ -10,11 +10,13 @@ import { OurEthos } from "@/components/sections/home/OurEthos";
 import { OurPromise } from "@/components/sections/home/OurPromise";
 import { Stats } from "@/components/sections/home/Stats";
 import { Testimonials } from "@/components/sections/home/Testimonials";
+import { JsonLd } from "@/components/JsonLd";
 import { KolamDivider } from "@/components/ui/KolamDivider";
 import { site } from "@/data/site";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionary";
 import { format } from "@/i18n/format";
+import { localBusinessJsonLd } from "@/lib/jsonLd";
 import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 
@@ -32,9 +34,18 @@ export async function generateMetadata({
   });
 }
 
-export default function HomePage() {
+export default async function HomePage({ params }: PageProps<"/[locale]">) {
+  const { locale } = await params;
+  if (!isLocale(locale)) return null;
+  const t = getDictionary(locale);
   return (
     <>
+      <JsonLd
+        data={localBusinessJsonLd(
+          locale,
+          format(t.meta.description, { area: site.serviceArea[locale] }),
+        )}
+      />
       <HeroCarousel />
       <BrandIntro />
       <OurPromise />

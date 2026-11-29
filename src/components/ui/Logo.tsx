@@ -15,6 +15,7 @@ export function Logo({
   size = 52,
   showText = true,
   singleLineName = false,
+  compactBelow360 = false,
   className,
   preload = false,
 }: {
@@ -28,13 +29,19 @@ export function Logo({
   showText?: boolean;
   /** keep line 1 on one line from xl up (header only) */
   singleLineName?: boolean;
+  /** Smaller logo and wordmark on phones narrower than 360px (header only) */
+  compactBelow360?: boolean;
   className?: string;
   preload?: boolean;
 }) {
   return (
     <Link
       href={href}
-      className={cn("group flex items-center gap-3", className)}
+      className={cn(
+        "group flex items-center gap-3",
+        compactBelow360 && "max-[359px]:gap-2",
+        className,
+      )}
       aria-label={label}
     >
       <Image
@@ -44,7 +51,10 @@ export function Logo({
         height={size}
         preload={preload}
         sizes={`${size}px`}
-        className="shrink-0 rounded-full shadow-softer ring-1 ring-gold-300"
+        className={cn(
+          "shrink-0 rounded-full shadow-softer ring-1 ring-gold-300",
+          compactBelow360 && "max-[359px]:size-10",
+        )}
       />
       {showText && (
         <span lang="en" className="flex flex-col leading-tight">
@@ -52,11 +62,18 @@ export function Logo({
             className={cn(
               "font-display text-[0.95rem] font-semibold text-navy sm:text-lg",
               singleLineName && "xl:text-[0.9375rem] xl:whitespace-nowrap 2xl:text-lg",
+              compactBelow360 && "max-[359px]:text-[0.8125rem]",
             )}
           >
             {line1}
           </span>
-          <span className="text-[0.65rem] font-bold tracking-[0.22em] text-gold-700 uppercase sm:text-xs">
+          <span
+            className={cn(
+              "text-[0.65rem] font-bold tracking-[0.22em] text-gold-700 uppercase sm:text-xs",
+              compactBelow360 &&
+                "max-[359px]:text-[0.5625rem] max-[359px]:tracking-[0.16em]",
+            )}
+          >
             {line2}
           </span>
         </span>

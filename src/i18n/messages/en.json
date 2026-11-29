@@ -547,6 +547,77 @@
       }
     }
   },
+  "contact": {
+    "meta": {
+      "title": "Contact us",
+      "description": "Call, WhatsApp or message Sri Chettinadu Kamadhenu Dairy Farm about orders, subscriptions or a farm visit."
+    },
+    "hero": {
+      "eyebrow": "Contact us",
+      "title": "We'd love to hear from you",
+      "lead": "Questions about our milk, a subscription or a farm visit? Call us, message us on WhatsApp, or use the form below and we'll get back to you."
+    },
+    "cards": {
+      "eyebrow": "Get in touch",
+      "title": "Ways to reach us",
+      "phone": "Phone",
+      "call": "Call us",
+      "whatsapp": "WhatsApp",
+      "chat": "Chat with us",
+      "chatLabel": "Chat with us on WhatsApp (opens in a new tab)",
+      "email": "Email",
+      "address": "Address",
+      "directions": "Get directions",
+      "hours": "Opening hours",
+      "businessHours": "Office hours",
+      "deliveryHours": "Morning delivery",
+      "deliveryDaily": "Every day, {time}",
+      "empty": "Our phone number, email and address will be listed here soon. Meanwhile, send us a message with the form – it reaches us on WhatsApp."
+    },
+    "form": {
+      "title": "Send us a message",
+      "fields": {
+        "name": "Your name",
+        "phone": "Mobile number",
+        "subject": "Subject",
+        "message": "Message"
+      },
+      "choose": "Choose a subject",
+      "subjects": {
+        "order": "Placing an order",
+        "subscription": "Subscription",
+        "visit": "Farm visit",
+        "other": "Something else"
+      },
+      "hints": {
+        "phone": "10-digit mobile number",
+        "message": "How can we help?"
+      },
+      "errors": {
+        "summary": "Please check the highlighted fields.",
+        "name": "Please enter your name.",
+        "phone": "Please enter a valid 10-digit mobile number.",
+        "subject": "Please choose a subject.",
+        "message": "Please write a short message.",
+        "tooLong": "Please keep your message a little shorter."
+      },
+      "submit": "Send on WhatsApp",
+      "note": "This opens WhatsApp with your message filled in – nothing is sent until you press send there.",
+      "whatsappTitle": "Hello Sri Chettinadu Kamadhenu Dairy Farm, I have a message for you.",
+      "success": {
+        "title": "Almost done!",
+        "text": "WhatsApp should now be open with your message. Just press send and we'll get back to you.",
+        "again": "Open WhatsApp again",
+        "another": "Send another message"
+      }
+    },
+    "map": {
+      "eyebrow": "Find us",
+      "title": "How to reach the farm",
+      "frameTitle": "Map showing the location of Sri Chettinadu Kamadhenu Dairy Farm",
+      "directions": "Get directions"
+    }
+  },
   "comingSoon": {
     "eyebrow": "Coming soon",
     "title": "{page} – coming soon",

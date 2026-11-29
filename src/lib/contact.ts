@@ -45,3 +45,30 @@ export function formatWhatsappMessage(
     .map(([label, v]) => `• ${label}: ${v}`);
   return [title, "", ...lines].join("\n");
 }
+
+/** Postal address as display lines; [] until address.line1 is filled in */
+export function addressLines(address = site.address): string[] {
+  if (!isSet(address.line1)) return [];
+  return [
+    address.line1,
+    [address.line2, address.district].filter(isSet).join(", "),
+    [address.state, address.postalCode].filter(isSet).join(" – "),
+  ].filter(isSet);
+}
+
+/**
+ * "Get directions" link: the Google Maps link from site.ts, or a Google Maps
+ * directions search for the address. "" when neither is set (link hidden).
+ */
+export function directionsHref(): string {
+  if (isSet(site.maps.url)) return site.maps.url;
+  const lines = addressLines();
+  if (lines.length === 0) return "";
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(lines.join(", "))}`;
+}
+
+/** Google Maps embed URL from site.ts – only real Google Maps embed links are allowed */
+export function mapEmbedSrc(): string {
+  const url = site.maps.embedUrl.trim();
+  return /^https:\/\/www\.google\.com\/maps\/embed\?/.test(url) ? url : "";
+}

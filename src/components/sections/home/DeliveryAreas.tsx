@@ -1,13 +1,14 @@
 import { MapPinIcon } from "@/components/icons";
 import { PlaceholderNotice } from "@/components/ui/PlaceholderNotice";
-import { Section } from "@/components/ui/Section";
+import { Section, type SectionTone } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { site } from "@/data/site";
 import { format, formatTimeRange } from "@/i18n/format";
 import { getI18n } from "@/i18n/server";
 import { PincodeChecker } from "./PincodeChecker";
 
-export async function DeliveryAreas() {
+/** Delivery areas list (site.ts) + pincode checker. Used on Home and Contact. */
+export async function DeliveryAreas({ tone }: { tone?: SectionTone } = {}) {
   const { locale, t } = await getI18n();
   const time = formatTimeRange(locale, site.hours.delivery.from, site.hours.delivery.to);
   const intro = time
@@ -17,6 +18,7 @@ export async function DeliveryAreas() {
   return (
     <Section
       id="delivery"
+      tone={tone}
       labelledBy="delivery-title"
       containerClassName="grid items-start gap-10 lg:grid-cols-2 lg:gap-16"
     >
