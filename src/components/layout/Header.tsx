@@ -77,14 +77,15 @@ export function Header() {
         {/* Thin gold double rule – Chettinad trim */}
         <div aria-hidden="true" className="h-1 border-b border-gold/60 bg-navy" />
 
-        <Container className="flex h-18 items-center justify-between gap-3 max-[359px]:gap-2 lg:h-20 xl:gap-2 2xl:gap-3">
+        <Container className="flex h-18 items-center justify-between gap-3 max-[359px]:gap-2 lg:h-20 xl:gap-2 2xl:max-w-[88rem] 2xl:gap-3">
           <Logo
             {...logoProps}
             preload
             singleLineName
             compactBelow360
             size={52}
-            className="min-w-0"
+            // never shrinks once the desktop menu is beside it, so it can't slide under the menu
+            className="min-w-0 xl:shrink-0"
           />
 
           {/* Desktop navigation */}
@@ -98,8 +99,8 @@ export function Header() {
                       href={localizedHref(locale, item.href)}
                       aria-current={active ? "page" : undefined}
                       className={cn(
-                        "relative block rounded-md px-2 py-2 text-nav whitespace-nowrap text-navy transition-colors hover:text-gold-700 2xl:px-3",
-                        "after:absolute after:inset-x-2 after:-bottom-0.5 after:h-0.5 after:origin-center after:scale-x-0 after:bg-gold after:transition-transform 2xl:after:inset-x-3",
+                        "relative block rounded-md px-2 py-2 text-nav whitespace-nowrap text-navy transition-colors hover:text-gold-700 2xl:px-3 ta:2xl:px-2",
+                        "after:absolute after:inset-x-2 after:-bottom-0.5 after:h-0.5 after:origin-center after:scale-x-0 after:bg-gold after:transition-transform 2xl:after:inset-x-3 ta:2xl:after:inset-x-2",
                         active ? "after:scale-x-100" : "hover:after:scale-x-100",
                       )}
                     >

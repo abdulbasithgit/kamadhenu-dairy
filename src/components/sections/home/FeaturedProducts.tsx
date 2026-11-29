@@ -28,7 +28,7 @@ export async function FeaturedProducts() {
         ))}
       </ul>
       <div className="mt-10 text-center">
-        <ButtonLink href={localizedHref(locale, "/products")} variant="outline">
+        <ButtonLink href={localizedHref(locale, "/products")} variant="outline" wrap>
           {t.products.viewAll} <ArrowRightIcon size={18} />
         </ButtonLink>
       </div>
