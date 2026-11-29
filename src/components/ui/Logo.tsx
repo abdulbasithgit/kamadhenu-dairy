@@ -45,7 +45,7 @@ export function Logo({
       aria-label={label}
     >
       <Image
-        src={withBasePath("/images/logo-small.png")}
+        src={withBasePath("/images/logo-small.webp")}
         alt=""
         width={size}
         height={size}
@@ -66,7 +66,7 @@ export function Logo({
             )}
           >
             {line1}
-          </span>
+          </span>{" "}
           <span
             className={cn(
               "text-[0.65rem] font-bold tracking-[0.22em] text-gold-700 uppercase sm:text-xs",

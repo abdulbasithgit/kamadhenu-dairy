@@ -44,6 +44,9 @@ export function LanguageToggle({
         size === "sm"
           ? "h-11 px-3 text-sm max-[359px]:px-2.5"
           : "h-12 w-full px-4 text-base",
+        // "தமிழ்" on English pages uses the device's own Tamil font, so English
+        // pages don't download the Tamil web font for this one word
+        target === "ta" && "font-[system-ui,sans-serif]",
         className,
       )}
     >

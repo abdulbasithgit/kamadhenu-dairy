@@ -35,7 +35,7 @@ export const products: Product[] = [
       { amount: 500, unit: "ml", price: null },
       { amount: 1, unit: "l", price: null },
     ],
-    image: { src: "/images/packaging.jpg", position: "70% center" },
+    image: { src: "/images/packaging.webp", position: "70% center" },
     featured: true,
   },
   {

@@ -78,12 +78,13 @@ All text/background colour pairs were checked for WCAG AA contrast.
 ## Images to supply
 
 Until a photo is supplied, a cream "… – replace" placeholder box is shown.
-To add a photo: put it in `public/images/` and set its `src`/`image` in the data file listed.
+To add a photo: put it in `public/images/` and set its `src`/`image` in the data file listed
+(WebP or JPG, sized for its frame – see [Performance](#performance-lighthouse-mobile)).
 
 | Image                                                                                                                                                                           | Where it's used                    | Set it in                              |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------- |
-| `logo.png` (supplied)                                                                                                                                                           | Header, footer                     | `public/images/logo.png`               |
-| `packaging.jpg` (supplied)                                                                                                                                                      | Hero slide 1, A2 Milk product card | `public/images/packaging.jpg`          |
+| `logo.png` (supplied; site uses `logo-small.webp`)                                                                                                                              | Header, footer                     | `public/images/logo.png`               |
+| `packaging.jpg` (supplied; site uses `packaging.webp` / `packaging-hero.webp`)                                                                                                  | Hero slide 1, A2 Milk product card | `public/images/packaging.jpg`          |
 | Cows grazing at the farm (portrait 4:5)                                                                                                                                         | Hero slide 2                       | `src/data/home.ts` → `heroSlides`      |
 | Morning doorstep delivery (portrait 4:5)                                                                                                                                        | Hero slide 3                       | `src/data/home.ts` → `heroSlides`      |
 | Family / farm founders (portrait 4:5)                                                                                                                                           | Home "Our story"                   | `src/data/home.ts` → `brandIntroImage` |
@@ -124,33 +125,73 @@ To add a photo: put it in `public/images/` and set its `src`/`image` in the data
   values. Delivery areas are added to it only once `deliveryAreasConfirmed` is `true`.
   Check it with Google's Rich Results Test after launch.
 
-## Placeholder content to replace before launch
+## Needs from the client
 
-- `src/data/site.ts` – all empty business details; `deliveryAreasConfirmed` (set `true` once real)
-- `src/data/home.ts` – `stats` (set `placeholder: false` once real), `certifications`
-- `src/data/testimonials.ts` + `reviews` in the JSON files – real reviews only, with permission
-- `src/data/products.ts` – pack sizes and prices
-- About page (`about` in the JSON files + `src/data/about.ts`):
-  - `about.story.paragraphs` – empty, so "Our story is coming soon" is shown; add the
-    family's real story as a list of paragraphs (English and Tamil)
-  - `about.team.message` – empty (hidden); add a short message from the owner if wanted.
-    The owner's name comes from `site.ownerName`
-  - `about.mission` – please confirm the mission/vision wording suits you
-    (`{area}` is filled in from `site.serviceArea`)
-  - `timeline` in `src/data/about.ts` – empty, so the timeline section is hidden; add real
-    milestones (years only if true) and their text in `about.timeline.items`
-  - The founding year ("Caring for cows since …") shows only once `site.foundedYear` is set
-- Our Farm page (`src/data/farm.ts` + `farm` in the JSON files):
-  - **Claims awaiting client confirmation – hidden on the site** until set to `confirmed: true`:
-    care cards `grazing` (daily open grazing) and `vetCare` (regular vet checks); hygiene points
-    `sterilised` (bottles sterilised before every fill), `tested` (regular milk testing) and
-    `staffHealth` (staff hygiene and health checks). Their wording is in `docs/tamil-review.csv`.
-  - Delivery time in "From farm to your door" comes from `site.hours.delivery`
-  - The FSSAI licence line appears only once `site.legal.fssaiLicence` is set
-- JSON files – free-sample terms (`sample.terms`), payment terms (`how.steps.pay`)
+Everything below is hidden or clearly labelled on the site until it is supplied – nothing
+unconfirmed is shown as fact. Tick items off as they arrive.
+
+### 1. Business details → `src/data/site.ts`
+
+- [ ] WhatsApp number (`contact.whatsapp`, digits only, e.g. `919876543210`) – **most important**:
+      until set, every WhatsApp button makes the visitor pick the chat themselves
+- [ ] Phone number, email
+- [ ] Full address (street, village/town, district, pincode)
+- [ ] Google Maps share link and embed link (`maps.url`, `maps.embedUrl`)
+- [ ] Office hours and morning delivery window (`hours.business`, `hours.delivery`)
+- [ ] FSSAI licence number; GST number (only if registered); UPI ID
+- [ ] Instagram / Facebook / YouTube links (only the ones that exist)
+- [ ] Owner's name (`ownerName`) and founding year (`foundedYear` – only if verified;
+      the logo mock-up says 1928)
+- [ ] Real domain for `url` at launch (now the GitHub Pages preview address)
+
+### 2. Facts to confirm
+
+- [ ] **Delivery areas and pincodes** (`deliveryAreas`), then set `deliveryAreasConfirmed: true`;
+      also confirm the main town in `serviceArea` ("in and around Karaikudi")
+- [ ] **Our Farm claims** in `src/data/farm.ts` (hidden until `confirmed: true`):
+      daily open grazing, regular vet checks, bottles sterilised before every fill,
+      regular milk testing, staff hygiene and health checks
+- [ ] Breed name(s) of the cows, if they want it mentioned (`src/data/home.ts` note)
+- [ ] Mission and vision wording (`about.mission` in the JSON files)
+- [ ] Free-sample terms (`sample.terms`) and payment terms (`how.steps.pay`)
+- [ ] That farm visits are offered (the Our Farm page invites bookings)
+- [ ] Certificates actually held (`certifications` in `src/data/home.ts`)
+
+### 3. Content to write (English + Tamil)
+
+- [ ] The family's story (`about.story.paragraphs`) – the page says "Our story is coming soon"
+- [ ] Optional short message from the owner (`about.team.message`)
+- [ ] Farm milestones, real years only (`timeline` in `src/data/about.ts` + `about.timeline.items`)
+- [ ] Real stats (`stats` in `src/data/home.ts`, then `placeholder: false`)
+- [ ] Real customer reviews, with permission (`src/data/testimonials.ts` + `reviews`)
+- [ ] Product pack sizes and prices (`src/data/products.ts`)
+
+### 4. Photos
+
+See [Images to supply](#images-to-supply) – 30+ photo slots currently show a labelled placeholder.
+
+### 5. Tamil review
+
+- [ ] A native speaker reviews every Tamil string – [`docs/tamil-review.csv`](docs/tamil-review.csv)
+      (upload to Google Sheets). Mark approved keys in `src/i18n/ta-reviewed.json`.
 
 Sample stats, reviews, certificates and delivery areas show a dashed "Sample / example"
 label on the site until you mark them real.
+
+## Performance (Lighthouse, mobile)
+
+Last checked on every built page in both languages (simulated mid-range phone, slow 4G):
+performance 90–96, accessibility 100, best practices 100. SEO shows 66 only because preview
+mode blocks indexing on purpose – with `previewMode: false` it is 100.
+
+Keep it that way:
+
+- Photos: use WebP or JPG, sized for where they appear (portrait hero ≈ 620×770,
+  4:3 cards ≈ 1000×750), ideally under 150 KB each. `packaging-hero.webp` is the 4:5 slice of
+  `packaging.jpg` the home hero shows; `logo-small.webp` is the 128px header/footer logo.
+- Fonts: Fraunces (SOFT axis) and DM Sans are self-hosted by `next/font`; the optical-size axis
+  is left out to halve the download. Noto Sans Tamil uses `display: optional` so Tamil text
+  never jumps when the font arrives, and English pages don't download it at all.
 
 ## Preview deployment (GitHub Pages)
 

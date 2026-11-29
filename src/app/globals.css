@@ -117,7 +117,10 @@
 @theme inline {
   --font-display: var(--font-fraunces), var(--font-noto-tamil), Georgia, serif;
   --font-sans: var(--font-dm-sans), var(--font-noto-tamil), system-ui, sans-serif;
-  --font-tamil: var(--font-noto-tamil), var(--font-dm-sans), sans-serif;
+  /* DM Sans first: it has no Tamil letters, so Tamil text still uses Noto, while
+     Latin characters inside Tamil text (A2, brand names) use the already-loaded
+     DM Sans instead of downloading Noto's separate Latin file */
+  --font-tamil: var(--font-dm-sans), var(--font-noto-tamil), sans-serif;
 }
 
 /* ---------------------------------------------------------------

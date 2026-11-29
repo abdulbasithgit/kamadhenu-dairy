@@ -9,22 +9,24 @@ import { DM_Sans, Fraunces, Noto_Sans_Tamil } from "next/font/google";
 const fraunces = Fraunces({
   subsets: ["latin"],
   variable: "--font-fraunces",
-  axes: ["SOFT", "opsz"],
+  axes: ["SOFT"],
   display: "swap",
 });
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
   variable: "--font-dm-sans",
-  axes: ["opsz"],
   display: "swap",
 });
 
 // Not preloaded: the browser only downloads it when Tamil text is on the page.
+// display "optional": if it isn't ready almost immediately, the phone's own Tamil
+// font is kept for this page view (Android's is Noto Sans Tamil too), so the text
+// never jumps when the web font arrives. It is cached for the next page.
 const notoTamil = Noto_Sans_Tamil({
   subsets: ["tamil"],
   variable: "--font-noto-tamil",
-  display: "swap",
+  display: "optional",
   preload: false,
 });
 

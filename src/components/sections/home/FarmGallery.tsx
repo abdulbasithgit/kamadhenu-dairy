@@ -94,7 +94,12 @@ export function FarmGallery({
             <button
               type="button"
               onClick={() => show(i)}
-              aria-label={format(t.gallery.open, { name: t.gallery.items[item.id].alt })}
+              // the label must contain the visible text (placeholder label until a photo is set)
+              aria-label={format(t.gallery.open, {
+                name: item.src
+                  ? t.gallery.items[item.id].alt
+                  : t.gallery.items[item.id].placeholder,
+              })}
               className={cn(
                 "group relative block w-full overflow-hidden rounded-lg border border-gold/40 shadow-softer",
                 shapeClass[item.shape],

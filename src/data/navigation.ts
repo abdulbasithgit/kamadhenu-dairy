@@ -36,3 +36,8 @@ export function builtPages(): string[] {
   const soon = new Set(comingSoonPages.map((p) => `/${p.slug}`));
   return [...mainNav, ...footerExtraNav].map((n) => n.href).filter((h) => !soon.has(h));
 }
+
+/** True while a page (by slug, e.g. "products") still shows "Coming soon" */
+export function isComingSoon(slug: string): boolean {
+  return comingSoonPages.some((p) => p.slug === slug);
+}

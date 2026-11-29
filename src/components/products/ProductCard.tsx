@@ -7,6 +7,7 @@ import { WhatsAppIcon } from "@/components/icons";
 import { buttonClasses } from "@/components/ui/Button";
 import { Placeholder } from "@/components/ui/Placeholder";
 import type { Product, ProductSize } from "@/data/products";
+import { isComingSoon } from "@/data/navigation";
 import { localizedHref } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionary";
 import { format } from "@/i18n/format";
@@ -26,7 +27,12 @@ export function ProductCard({ product }: { product: Product }) {
   const copy = t.products.items[product.slug];
   const size = product.sizes[sizeIndex];
   const label = sizeLabel(size, t);
-  const href = localizedHref(locale, `/products/${product.slug}`);
+  // Product detail pages come with the Products page (Phase 3). Until then the
+  // card opens /products/ (its "Coming soon" page) instead of a missing page.
+  const href = localizedHref(
+    locale,
+    isComingSoon("products") ? "/products" : `/products/${product.slug}`,
+  );
   const price =
     size.price === null
       ? t.common.priceOnRequest

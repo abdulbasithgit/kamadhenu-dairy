@@ -9,7 +9,9 @@ import type { Dictionary } from "@/i18n/dictionary";
 type Image = { src: string; position?: string };
 
 export const heroSlides: { id: keyof Dictionary["hero"]["slides"]; image?: Image }[] = [
-  { id: "milk", image: { src: "/images/packaging.jpg", position: "70% center" } },
+  // packaging-hero.webp = the 4:5 slice of packaging.jpg the portrait frame shows
+  // (made at 70% from the left), so phones download half the bytes
+  { id: "milk", image: { src: "/images/packaging-hero.webp" } },
   { id: "cows" }, // TODO: photo of cows grazing (portrait 4:5)
   { id: "delivery" }, // TODO: photo of morning delivery (portrait 4:5)
 ];

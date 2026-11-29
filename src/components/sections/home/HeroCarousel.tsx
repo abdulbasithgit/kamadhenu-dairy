@@ -126,6 +126,7 @@ export function HeroCarousel() {
                       fill
                       preload={i === 0}
                       loading={i === 0 ? "eager" : "lazy"}
+                      fetchPriority={i === 0 ? "high" : "auto"}
                       sizes="(min-width: 768px) 384px, 320px"
                       className="object-cover"
                       style={{ objectPosition: slide.image.position ?? "center" }}
