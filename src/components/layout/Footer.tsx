@@ -212,11 +212,11 @@ export async function Footer() {
           <p>
             {format(t.footer.rights, { year: new Date().getFullYear(), name: site.name })}
           </p>
-          {(isSet(legal.fssaiLicence) || isSet(legal.gstNumber)) && (
+          {(isSet(legal.fssaiRegistration) || isSet(legal.gstNumber)) && (
             <p>
               {[
-                isSet(legal.fssaiLicence) &&
-                  format(t.footer.fssai, { number: legal.fssaiLicence }),
+                isSet(legal.fssaiRegistration) &&
+                  format(t.footer.fssai, { number: legal.fssaiRegistration }),
                 isSet(legal.gstNumber) &&
                   format(t.footer.gst, { number: legal.gstNumber }),
               ]

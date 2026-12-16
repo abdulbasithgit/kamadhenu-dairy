@@ -2,7 +2,7 @@
  * Products (structure only). Names and descriptions live in
  * src/i18n/messages/{en,ta}.json → products.items.<slug>.
  *
- * TODO: confirm every pack size and add real prices (price: null shows "Price on request").
+ * TODO: confirm every pack size and add the missing prices (price: null shows "Price on request").
  */
 import type { Dictionary } from "@/i18n/dictionary";
 
@@ -33,7 +33,8 @@ export const products: Product[] = [
     category: "milk",
     sizes: [
       { amount: 500, unit: "ml", price: null },
-      { amount: 1, unit: "l", price: null },
+      // ₹60 per litre, from the client's poster
+      { amount: 1, unit: "l", price: 60 },
     ],
     image: { src: "/images/packaging.webp", position: "70% center" },
     featured: true,
@@ -45,6 +46,7 @@ export const products: Product[] = [
       { amount: 200, unit: "g", price: null },
       { amount: 500, unit: "g", price: null },
     ],
+    image: { src: "/images/product-curd.webp" },
     featured: true,
   },
   {
@@ -55,6 +57,7 @@ export const products: Product[] = [
       { amount: 500, unit: "ml", price: null },
       { amount: 1, unit: "l", price: null },
     ],
+    image: { src: "/images/product-ghee.webp" },
     featured: true,
   },
   {
@@ -70,6 +73,7 @@ export const products: Product[] = [
     slug: "paneer",
     category: "paneer",
     sizes: [{ amount: 200, unit: "g", price: null }],
+    image: { src: "/images/product-paneer.webp" },
     featured: false,
     isNew: true,
   },
@@ -80,6 +84,7 @@ export const products: Product[] = [
       { amount: 200, unit: "ml", price: null },
       { amount: 500, unit: "ml", price: null },
     ],
+    image: { src: "/images/product-buttermilk.webp" },
     featured: true,
   },
 ];

@@ -77,7 +77,7 @@
     "viewOnMap": "View on Google Maps",
     "social": "Social media",
     "socialLabel": "{platform} (opens in a new tab)",
-    "fssai": "FSSAI Lic. No. {number}",
+    "fssai": "FSSAI Reg. No. {number}",
     "gst": "GSTIN {number}",
     "rights": "© {year} {name}. All rights reserved.",
     "madeWith": "Made with care in Chettinad, Tamil Nadu."
@@ -181,13 +181,13 @@
       "thick-curd": {
         "name": "Thick Curd",
         "description": "Set the old way from our own milk – mild, creamy and good with every meal.",
-        "imageAlt": "Thick curd in a clay pot",
+        "imageAlt": "Pouch of Farm Fresh Pure Cow Curd",
         "placeholder": "Curd pot photo – replace"
       },
       "cow-ghee": {
         "name": "Pure Cow Ghee",
         "description": "Golden ghee made from the cream of our cows' milk, with a rich, nutty aroma.",
-        "imageAlt": "Golden cow ghee in a glass jar",
+        "imageAlt": "Glass jar of Pure Cow Ghee",
         "placeholder": "Ghee jar photo – replace"
       },
       "white-butter": {
@@ -199,13 +199,13 @@
       "paneer": {
         "name": "Soft Paneer",
         "description": "Fresh, soft paneer for curries, tikkas and snacks.",
-        "imageAlt": "Soft paneer cubes",
+        "imageAlt": "Box of Fresh Paneer",
         "placeholder": "Paneer photo – replace"
       },
       "spiced-buttermilk": {
         "name": "Spiced Buttermilk",
         "description": "Neer mor with curry leaves, ginger and a little green chilli – a cooling summer drink.",
-        "imageAlt": "A glass of spiced buttermilk",
+        "imageAlt": "Pouch of Spiced Buttermilk",
         "placeholder": "Buttermilk glass photo – replace"
       }
     }
@@ -328,14 +328,12 @@
   },
   "certs": {
     "eyebrow": "Trust",
-    "title": "Licences & certifications",
-    "notice": "Placeholders – real certificates will be added",
-    "licenceNo": "Licence no. {number}",
+    "title": "Food safety registration",
+    "registrationNo": "Registration no. {number}",
     "items": {
       "fssai": "FSSAI",
       "labReport": "Milk lab test report",
-      "vetCheck": "Veterinary health check",
-      "more": "More certificates"
+      "vetCheck": "Veterinary health check"
     }
   },
   "delivery": {
@@ -379,7 +377,11 @@
       "title": "How it all began",
       "since": "Caring for cows since {year}",
       "comingSoon": "Our story is coming soon.",
-      "paragraphs": [],
+      "paragraphs": [
+        "It began with a simple worry: these days it's hard to know which milk to trust. We wanted our own children, and the people of our town, to have pure, natural cow's milk.",
+        "We started small, with just a few cows, giving milk to our own family and a few homes nearby. As neighbours tasted the difference, their support encouraged us to keep going – with green fodder, clean water and loving care for every cow.",
+        "From milking to chilling to your doorstep, we follow modern hygiene. But our ghee, curd and butter are still made the traditional way, just as our elders taught us."
+      ],
       "imagePlaceholder": "Family at the farm – replace",
       "imageAlt": "The family behind the farm"
     },
@@ -389,11 +391,11 @@
       "items": {
         "mission": {
           "title": "Our mission",
-          "text": "To bring fresh, honest milk from native cows to families in and around {area} every morning – nothing added, nothing taken away."
+          "text": "To bring pure, unadulterated cow's milk straight from our farm to homes in and around {area} – combining the cattle care our elders practised with today's standards of hygiene."
         },
         "vision": {
           "title": "Our vision",
-          "text": "A future where homes in and around {area} can get their milk from a farm they know and trust, and where native cattle and traditional dairy skills keep thriving."
+          "text": "To be a name that stands for purity and trust in and around {area}, making natural milk and traditional dairy foods easy to get – and, together with local farmers, helping to protect our native cattle breeds."
         }
       }
     },
@@ -475,7 +477,7 @@
       "eyebrow": "Farm to your door",
       "title": "From our farm to your door",
       "intro": "Every bottle takes the same short, careful journey – usually within a few hours.",
-      "deliveryWindow": "Bottles reach your doorstep between {time}.",
+      "deliveryWindow": "Bottles reach your doorstep every morning, {time}.",
       "steps": {
         "milking": {
           "title": "Milking",
@@ -498,7 +500,7 @@
     "hygiene": {
       "eyebrow": "Hygiene & quality",
       "title": "Clean at every step",
-      "licence": "FSSAI licence no. {number}",
+      "registration": "FSSAI registration no. {number}",
       "items": {
         "nothingAdded": "Nothing added – no preservatives, no thickeners, no water.",
         "chilled": "Milk is chilled straight after milking.",

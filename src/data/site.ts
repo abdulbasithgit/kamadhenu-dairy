@@ -93,7 +93,8 @@ export interface SiteConfig {
   };
 
   legal: {
-    fssaiLicence: string;
+    /** 14-digit FSSAI number. The client holds a REGISTRATION (not a licence). */
+    fssaiRegistration: string;
     gstNumber: string;
   };
 
@@ -126,13 +127,15 @@ export const site: SiteConfig = {
   foundedYear: null,
 
   contact: {
-    phone: "", // TODO
-    whatsapp: "", // TODO – digits only, e.g. "919876543210"
-    email: "", // TODO
+    phone: "+91 94866 23001",
+    // The client's text gives this one number for both calls and WhatsApp
+    whatsapp: "919486623001",
+    email: "kamadhenudairykkd@gmail.com",
   },
 
   address: {
-    line1: "", // TODO
+    // TODO: client to confirm which address to publish (certificate and packs differ)
+    line1: "",
     line2: "", // TODO: village / town
     district: "", // TODO
     state: "Tamil Nadu",
@@ -148,8 +151,8 @@ export const site: SiteConfig = {
   hours: {
     // TODO, e.g. [{ days: ["mon", "tue", "wed", "thu", "fri", "sat"], opens: "09:00", closes: "18:00" }]
     business: [],
-    // TODO, e.g. { from: "05:30", to: "07:30" }
-    delivery: { from: "", to: "" },
+    // From the client's text: "5:30 to 7:00 every morning"
+    delivery: { from: "05:30", to: "07:00" },
   },
 
   payments: {
@@ -157,7 +160,8 @@ export const site: SiteConfig = {
   },
 
   legal: {
-    fssaiLicence: "", // TODO
+    // Fee paid up to 06-08-2027 – renew before then
+    fssaiRegistration: "22426161000350",
     gstNumber: "", // TODO (only if registered)
   },
 

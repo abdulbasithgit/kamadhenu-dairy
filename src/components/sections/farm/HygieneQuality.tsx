@@ -9,12 +9,12 @@ import { getI18n } from "@/i18n/server";
 import { isSet } from "@/lib/contact";
 
 /**
- * Short hygiene & quality list (confirmed points only). A licence line is
- * shown only when site.legal.fssaiLicence is set – no certificate otherwise.
+ * Short hygiene & quality list (confirmed points only). A registration line is
+ * shown only when site.legal.fssaiRegistration is set – no certificate otherwise.
  */
 export async function HygieneQuality() {
   const points = hygienePoints.filter((p) => p.confirmed);
-  const fssai = isSet(site.legal.fssaiLicence) ? site.legal.fssaiLicence : null;
+  const fssai = isSet(site.legal.fssaiRegistration) ? site.legal.fssaiRegistration : null;
   if (points.length === 0 && !fssai) return null;
   const { t } = await getI18n();
   const copy = t.farm.hygiene;
@@ -35,7 +35,7 @@ export async function HygieneQuality() {
         {fssai && (
           <p className="mt-6 flex items-center justify-center gap-2 text-sm font-semibold text-gold-700">
             <ShieldCheckIcon size={20} className="text-leaf-700" />
-            {format(copy.licence, { number: fssai })}
+            {format(copy.registration, { number: fssai })}
           </p>
         )}
       </FadeIn>

@@ -52,9 +52,10 @@ export const hygienePoints: Omit<Claim<keyof Farm["hygiene"]["items"]>, "icon">[
   { id: "chilled", confirmed: true },
   { id: "glass", confirmed: true },
   { id: "handling", confirmed: true },
+  // From the client's text ("quality-tested every day before delivery")
+  { id: "tested", confirmed: true },
   // TODO: confirm each of these before setting true
   { id: "sterilised", confirmed: false },
-  { id: "tested", confirmed: false },
   { id: "staffHealth", confirmed: false },
 ];
 

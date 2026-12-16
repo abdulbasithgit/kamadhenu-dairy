@@ -76,10 +76,15 @@ export const gallery: GalleryItem[] = [
   { id: "ghee", shape: "tall" },
 ];
 
-// TODO: list only certificates you actually hold. FSSAI number comes from site.ts.
-export const certifications: (keyof Dictionary["certs"]["items"])[] = [
-  "fssai",
-  "labReport",
-  "vetCheck",
-  "more",
+/**
+ * Only certificates the farm actually holds are shown (the rest stay hidden).
+ * The FSSAI number comes from site.ts.
+ */
+export const certifications: {
+  id: keyof Dictionary["certs"]["items"];
+  confirmed: boolean;
+}[] = [
+  { id: "fssai", confirmed: true },
+  { id: "labReport", confirmed: false }, // TODO
+  { id: "vetCheck", confirmed: false }, // TODO
 ];
