@@ -25,6 +25,16 @@ export const missionVision: { id: keyof About["mission"]["items"]; icon: IconNam
   { id: "vision", icon: "leaf" },
 ];
 
+export const coreValues: {
+  id: keyof About["mission"]["values"]["items"];
+  icon: IconName;
+}[] = [
+  { id: "purity", icon: "drop" },
+  { id: "cattle", icon: "cow" },
+  { id: "openness", icon: "shield" },
+  { id: "environment", icon: "leaf" },
+];
+
 // TODO: if you want to name the breed(s) you keep (e.g. in "nativeCows"), only do so if true.
 export const a2Points: { id: keyof About["a2"]["items"]; icon: IconName }[] = [
   { id: "whatIs", icon: "drop" },

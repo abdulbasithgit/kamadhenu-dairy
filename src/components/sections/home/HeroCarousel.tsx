@@ -101,19 +101,21 @@ export function HeroCarousel() {
                   </p>
                   <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap">
                     <ButtonLink
-                      href={localizedHref(locale, "/subscribe")}
+                      href={whatsappHref(t.whatsapp.greeting)}
+                      external
                       size="lg"
+                      wrap
                       className="rich:bg-cream rich:text-navy rich:hover:bg-gold-100"
                     >
-                      {t.common.subscribeNow} <ArrowRightIcon size={18} />
+                      {t.hero.order} <ArrowRightIcon size={18} />
                     </ButtonLink>
                     <ButtonLink
-                      href={whatsappHref(t.whatsapp.freeSample)}
-                      external
+                      href={`${localizedHref(locale, "/our-farm")}#visit`}
                       variant="gold"
                       size="lg"
+                      wrap
                     >
-                      {t.common.tryFreeSample}
+                      {t.hero.visit}
                     </ButtonLink>
                   </div>
                 </div>

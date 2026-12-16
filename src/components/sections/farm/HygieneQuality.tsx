@@ -20,7 +20,12 @@ export async function HygieneQuality() {
   const copy = t.farm.hygiene;
   return (
     <Section labelledBy="hygiene-title" containerClassName="max-w-4xl">
-      <SectionHeading id="hygiene-title" eyebrow={copy.eyebrow} title={copy.title} />
+      <SectionHeading
+        id="hygiene-title"
+        eyebrow={copy.eyebrow}
+        title={copy.title}
+        intro={copy.intro}
+      />
       <FadeIn className="mt-10">
         <ul className="grid gap-x-8 gap-y-4 rounded-lg border border-gold/60 bg-cream-50 p-6 shadow-softer sm:grid-cols-2 sm:p-8">
           {points.map((p) => (

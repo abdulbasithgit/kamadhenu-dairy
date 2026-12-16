@@ -96,8 +96,8 @@
     "slides": {
       "milk": {
         "eyebrow": "Premium A2 Milk",
-        "headline": "Pure A2 milk from our native cows to your doorstep",
-        "subtext": "Fresh every morning, in clean glass bottles – the way milk tasted when we were children.",
+        "headline": "Natural, pure farm milk – at your doorstep!",
+        "subtext": "100% pure, unadulterated cow's milk and traditional dairy foods, straight from cows raised with love.",
         "imageAlt": "Sri Chettinadu Kamadhenu Premium A2 Milk in glass bottles and a carton",
         "placeholder": "Milk bottles photo – replace"
       },
@@ -115,39 +115,41 @@
         "imageAlt": "Morning doorstep delivery",
         "placeholder": "Morning doorstep delivery photo – replace"
       }
-    }
+    },
+    "order": "Order today",
+    "visit": "Visit the farm"
   },
   "intro": {
     "eyebrow": "Our story",
     "title": "A small farm with a simple promise",
     "paragraphs": [
-      "In the heart of Chettinad, we look after our cows the way families here always have – with patience, clean water, green fodder and plenty of open space.",
-      "We started Kamadhenu Dairy because we wanted our own children to drink milk we could trust. Today we share that same milk with families around us: nothing added, nothing taken away."
+      "A warm welcome to traditional farm life, full of purity and health! At Sri Chettinadu Kamadhenu Dairy Farm, our cows are raised with love in natural surroundings, and we bring their 100% pure, unadulterated milk straight to your home.",
+      "With no chemicals or preservatives, we dedicate our fresh milk, milked every morning, and our traditional dairy foods to your family's wellbeing."
     ],
     "readStory": "Read our story",
     "imagePlaceholder": "Family / farm founders photo – replace",
     "imageAlt": "Our family at the farm"
   },
   "promise": {
-    "eyebrow": "Why A2 milk",
-    "title": "Our promise to your family",
-    "intro": "Good milk doesn't need clever marketing. It needs healthy cows, clean hands and a short trip to your door.",
+    "eyebrow": "Quality and trust",
+    "title": "Why choose us?",
+    "intro": "Your family's wellbeing is our foremost aim.",
     "items": {
-      "nativeBreed": {
-        "title": "Native breed cows",
-        "text": "Our milk comes from native Indian cows, which naturally give A2 milk."
+      "pure": {
+        "title": "100% unadulterated",
+        "text": "Pure milk, quality-tested every day."
       },
-      "noPreservatives": {
-        "title": "No preservatives",
-        "text": "No preservatives, no thickeners, no added water. Just milk."
+      "hygiene": {
+        "title": "Hygienic care",
+        "text": "Milked in a modern, clean way and then chilled."
       },
-      "fresh": {
-        "title": "Farm-fresh within hours",
-        "text": "Milked early in the morning, chilled, and on its way to you within hours."
+      "morning": {
+        "title": "Morning delivery",
+        "text": "At your doorstep before 7:00 every morning."
       },
-      "glass": {
-        "title": "Glass bottle delivery",
-        "text": "Clean, reusable glass bottles keep milk tasting fresh and cut down on plastic."
+      "visit": {
+        "title": "Farm visits",
+        "text": "Come and see our farm in person at any time."
       }
     }
   },
@@ -170,43 +172,43 @@
   },
   "products": {
     "eyebrow": "From our farm",
-    "title": "Fresh from Kamadhenu",
-    "intro": "Everything is made from our own cows' milk, in small batches.",
+    "title": "Our products",
+    "intro": "Along with full-fat cow's milk, milked fresh on our farm every day, we offer quality dairy foods made the traditional way. Fragrant ghee, thick curd, nourishing buttermilk, soft paneer and pure butter are all made naturally, with no artificial flavourings.",
     "viewAll": "View all products",
     "items": {
       "a2-milk": {
         "name": "Premium A2 Milk",
-        "description": "Whole milk from our native cows, chilled soon after milking and delivered in glass bottles.",
+        "description": "100% natural cow's milk, with no added water or milk powder.",
         "imageAlt": "Premium A2 Milk in a glass bottle and a carton",
         "placeholder": "A2 milk bottle photo – replace"
       },
       "thick-curd": {
         "name": "Thick Curd",
-        "description": "Set the old way from our own milk – mild, creamy and good with every meal.",
+        "description": "Thick curd, made fresh every day.",
         "imageAlt": "Pouch of Farm Fresh Pure Cow Curd",
         "placeholder": "Curd pot photo – replace"
       },
       "cow-ghee": {
-        "name": "Pure Cow Ghee",
-        "description": "Golden ghee made from the cream of our cows' milk, with a rich, nutty aroma.",
+        "name": "Traditional Cow Ghee",
+        "description": "Pure ghee, slow-cooked the traditional way, full of aroma and flavour.",
         "imageAlt": "Glass jar of Pure Cow Ghee",
         "placeholder": "Ghee jar photo – replace"
       },
       "white-butter": {
         "name": "Fresh White Butter",
-        "description": "Soft, unsalted white butter, churned in small batches.",
+        "description": "Soft butter with nothing artificial added.",
         "imageAlt": "Fresh white butter",
         "placeholder": "White butter photo – replace"
       },
       "paneer": {
-        "name": "Soft Paneer",
-        "description": "Fresh, soft paneer for curries, tikkas and snacks.",
+        "name": "Fresh Paneer",
+        "description": "Soft paneer with nothing artificial added.",
         "imageAlt": "Box of Fresh Paneer",
         "placeholder": "Paneer photo – replace"
       },
       "spiced-buttermilk": {
         "name": "Spiced Buttermilk",
-        "description": "Neer mor with curry leaves, ginger and a little green chilli – a cooling summer drink.",
+        "description": "Nourishing buttermilk, made fresh every day.",
         "imageAlt": "Pouch of Spiced Buttermilk",
         "placeholder": "Buttermilk glass photo – replace"
       }
@@ -237,25 +239,25 @@
     }
   },
   "services": {
-    "eyebrow": "Our services",
+    "eyebrow": "Special services",
     "title": "Milk for homes, functions and shops",
-    "intro": "From one bottle a day to a big order for a wedding, just ask us.",
+    "intro": "These are the special services Sri Chettinadu Kamadhenu Dairy Farm offers to meet its customers' needs.",
     "items": {
       "bottles": {
-        "title": "Glass bottle delivery",
-        "text": "Milk in cleaned, reusable glass bottles, brought to your doorstep every morning."
+        "title": "Clean glass bottle delivery",
+        "text": "To avoid plastic and keep the milk's natural taste and goodness, we deliver it in cleaned glass bottles. It comes straight to your doorstep every morning, and because the bottles are reusable, they are kinder to the environment too."
       },
       "subscription": {
-        "title": "Flexible subscription",
-        "text": "Take 500 ml, 1 litre or more a day. Change the quantity when you need to, and pause delivery while you travel."
+        "title": "Monthly subscription",
+        "text": "Easily change how much milk you take each day (500 ml, 1 litre or more), and pause delivery for a while when you are out of town or abroad."
       },
       "events": {
-        "title": "Bulk orders for functions",
-        "text": "Milk, curd, buttermilk and ghee for weddings, ear-piercing ceremonies, housewarmings and temple festivals, delivered on time."
+        "title": "Bulk orders for celebrations",
+        "text": "Milk, curd, buttermilk and ghee in bulk, delivered on time, for every celebration: weddings, ear-piercing ceremonies, housewarmings and temple festivals."
       },
       "business": {
-        "title": "Supply for shops and hotels",
-        "text": "Daily milk and dairy products at wholesale rates for tea shops, hotels, bakeries and sweet shops in and around {area}."
+        "title": "Regular supply for businesses",
+        "text": "Quality milk and dairy products at wholesale prices, matched to the daily needs of tea shops, hotels, bakeries and sweet shops in and around {area}."
       }
     },
     "ask": "Ask on WhatsApp",
@@ -394,8 +396,8 @@
     },
     "hero": {
       "eyebrow": "About us",
-      "title": "Rooted in Chettinad, raised with care",
-      "lead": "We're a small family dairy farm. Here's who we are, why we keep native cows, and what we promise every family we deliver to.",
+      "title": "A farm where tradition meets purity",
+      "lead": "At Sri Chettinadu Kamadhenu Dairy Farm, we believe good milk comes only from healthy cows. On our farm in Karaikudi, cows are raised hygienically on natural feed. The milk we collect each morning reaches your home within hours, with no adulteration.",
       "imagePlaceholder": "Farm photo – replace",
       "imageAlt": "Our farm in Chettinad"
     },
@@ -404,10 +406,23 @@
       "title": "How it all began",
       "since": "Caring for cows since {year}",
       "comingSoon": "Our story is coming soon.",
-      "paragraphs": [
-        "It began with a simple worry: these days it's hard to know which milk to trust. We wanted our own children, and the people of our town, to have pure, natural cow's milk.",
-        "We started small, with just a few cows, giving milk to our own family and a few homes nearby. As neighbours tasted the difference, their support encouraged us to keep going – with green fodder, clean water and loving care for every cow.",
-        "From milking to chilling to your doorstep, we follow modern hygiene. But our ghee, curd and butter are still made the traditional way, just as our elders taught us."
+      "sections": [
+        {
+          "title": "How and why we began",
+          "text": "In today's rushed world, it worries everyone that even milk, such an important part of our daily food, is being adulterated more and more. One small thought laid the foundation for Sri Chettinadu Kamadhenu Dairy Farm: \"We should give our children, and the people of our town, 100% pure, natural cow's milk.\" We began our journey very simply in Karaikudi, with just a few cows."
+        },
+        {
+          "title": "How the farm grew",
+          "text": "At first we supplied milk only to our own family and a few nearby homes. Customers who noticed its natural taste and purity gave us great support and encouragement. Determined never to compromise on quality, we expanded the farm step by step. With naturally grown green fodder, clean drinking water and loving care, we raised healthy cattle."
+        },
+        {
+          "title": "Traditional and modern",
+          "text": "Technology changes with the times, but we have never given up our traditional values. From milking to chilling and bringing the milk safely to your home, we follow modern hygiene practices. At the same time, we still make ghee, curd and butter the traditional way our ancestors taught us."
+        },
+        {
+          "title": "Today and tomorrow...",
+          "text": "Our heartfelt thanks to every customer who has supported the growth of our farm. Our foremost aim is to keep bringing goodness to your homes with the same purity and dedication in the years to come."
+        }
       ],
       "imagePlaceholder": "Family at the farm – replace",
       "imageAlt": "The family behind the farm"
@@ -418,11 +433,33 @@
       "items": {
         "mission": {
           "title": "Our mission",
-          "text": "To bring pure, unadulterated cow's milk straight from our farm to homes in and around {area} – combining the cattle care our elders practised with today's standards of hygiene."
+          "text": "The foremost aim of Sri Chettinadu Kamadhenu Dairy Farm is to bring 100% pure, natural cow's milk, free of any adulteration, straight to every home. By combining our ancestors' traditional ways of raising cattle with today's standards of hygiene, we want to help raise a healthy generation. By raising our cows with love and natural green fodder, we practise sustainable farming that does no harm to nature or cattle."
         },
         "vision": {
           "title": "Our vision",
-          "text": "To be a name that stands for purity and trust in and around {area}, making natural milk and traditional dairy foods easy to get – and, together with local farmers, helping to protect our native cattle breeds."
+          "text": "In the years ahead, we want our farm to stand for purity and trust in and around {area}. We want to make natural, chemical-free milk and traditional dairy foods easy for everyone to get, and to bring healthy eating habits back to our community. Our dream is also to be a model farm that works with local farmers to protect traditional native cattle breeds and strengthen a self-reliant village economy."
+        }
+      },
+      "intro": "A journey towards a healthy community",
+      "values": {
+        "title": "Our core values",
+        "items": {
+          "purity": {
+            "title": "Uncompromising purity",
+            "text": "Milk with its natural goodness intact and no preservatives."
+          },
+          "cattle": {
+            "title": "Cattle welfare",
+            "text": "Caring for our cows with love as part of our family, not as goods for business."
+          },
+          "openness": {
+            "title": "Openness",
+            "text": "Building trust by letting customers come and see how our farm works at any time."
+          },
+          "environment": {
+            "title": "Protecting the environment",
+            "text": "Using less plastic and delivering milk and dairy products in nature-friendly ways."
+          }
         }
       }
     },
@@ -472,10 +509,10 @@
     "hero": {
       "eyebrow": "Our farm",
       "title": "Where your milk begins",
-      "lead": "Meet our cows, see how we look after them, and follow your milk from the morning milking to your doorstep. You're welcome to come and see it for yourself.",
+      "lead": "Sri Chettinadu Kamadhenu Dairy Farm, in Karaikudi, is a model farm that combines traditional farming with modern standards of hygiene. Believing that good milk comes only from healthy cows, we give our cattle only natural green fodder. From milking to chilling and bottling, everything is handled with great cleanliness, and the milk reaches your doorstep within hours.",
       "imagePlaceholder": "Farm photo – replace",
       "imageAlt": "Our farm and cows",
-      "bookVisit": "Book a farm visit"
+      "bookVisit": "Visit the farm"
     },
     "care": {
       "eyebrow": "Cow care",
@@ -526,7 +563,7 @@
     },
     "hygiene": {
       "eyebrow": "Hygiene & quality",
-      "title": "Clean at every step",
+      "title": "Quality and trust",
       "registration": "FSSAI registration no. {number}",
       "items": {
         "nothingAdded": "Nothing added – no preservatives, no thickeners, no water.",
@@ -536,7 +573,8 @@
         "sterilised": "Bottles are washed and sterilised before every fill.",
         "tested": "Milk is tested regularly for quality.",
         "staffHealth": "Everyone who handles milk follows strict hygiene and health checks."
-      }
+      },
+      "intro": "Your family's wellbeing is our foremost aim. Every drop of milk from our farm is quality-tested each day before it is delivered. We bring 100% pure milk, with no added water or milk powder, to your home before 7:00 every morning. You are welcome to visit at any time to see how clean our farm is and how we care for our cows."
     },
     "visit": {
       "eyebrow": "Visit us",
@@ -583,8 +621,8 @@
     },
     "hero": {
       "eyebrow": "Contact us",
-      "title": "We'd love to hear from you",
-      "lead": "Questions about our milk, a subscription or a farm visit? Call us, message us on WhatsApp, or use the form below and we'll get back to you."
+      "title": "Join us today!",
+      "lead": "Would you like pure farm milk at home every morning? Starting a milk subscription is easy: daily or on alternate days, to suit your needs. To order or to visit the farm, call the number below or send us a message on WhatsApp."
     },
     "cards": {
       "eyebrow": "Get in touch",
@@ -650,49 +688,29 @@
   "faq": {
     "meta": {
       "title": "Questions and answers",
-      "description": "Delivery times, areas, quantities, pausing your milk, bulk orders and farm visits – answers from Sri Chettinadu Kamadhenu Dairy Farm."
+      "description": "Delivery times, pausing your milk and farm visits – answers from Sri Chettinadu Kamadhenu Dairy Farm."
     },
     "hero": {
       "eyebrow": "FAQ",
-      "title": "Questions people ask us",
+      "title": "Frequently asked questions",
       "lead": "Short answers about our milk, delivery and farm. Can't find yours? Just ask us."
     },
     "items": {
       "different": {
-        "question": "How is your milk different from packet milk?",
-        "answer": "It comes straight from our farm to your home within hours of milking. We add no water, milk powder or preservatives."
-      },
-      "order": {
-        "question": "How do I order?",
-        "answer": "Message us on WhatsApp or call us. Tell us what you need, how much, and where you live, and we will take it from there."
-      },
-      "areas": {
-        "question": "Where do you deliver?",
-        "answer": "We deliver in and around {area}. Send us your pincode on WhatsApp and we will tell you if we reach your street."
+        "question": "How is your farm milk different from packet milk?",
+        "answer": "Packet milk may have preservatives to make it last longer, and milk powder mixed in. Our farm milk is 100% natural. It is delivered straight to your home within hours of milking, with no adulteration."
       },
       "time": {
-        "question": "What time will the milk arrive?",
-        "answer": "Every morning, {time}."
-      },
-      "quantity": {
-        "question": "How much milk can I order, and how often?",
-        "answer": "You can take 500 ml, 1 litre or more, every day or on alternate days. You can change the quantity later."
+        "question": "By what time is milk delivered each day?",
+        "answer": "Milk reaches your doorstep between {from} and {to} every morning."
       },
       "pause": {
-        "question": "Can I pause delivery when I am away?",
-        "answer": "Yes. Send us a WhatsApp message by the night before, and we will stop delivery for the days you are away."
-      },
-      "bottles": {
-        "question": "Are the glass bottles reused?",
-        "answer": "Yes. Our milk bottles are reusable, and we clean them before using them again."
-      },
-      "bulk": {
-        "question": "Do you take bulk orders?",
-        "answer": "Yes. We supply milk, curd, buttermilk and ghee for weddings and other functions, and make regular deliveries to tea shops, hotels, bakeries and sweet shops."
+        "question": "Can we pause milk delivery when we are out of town?",
+        "answer": "Certainly! Let us know on WhatsApp the night before. We will pause delivery for the days you are away, and you can extend your subscription by those days."
       },
       "visit": {
-        "question": "Can I visit the farm?",
-        "answer": "Yes, you are welcome to see our cows and how we care for them. Please let us know before you come."
+        "question": "Can we come and see your farm in person?",
+        "answer": "You are most welcome. You can come at any time to see how our cows are raised and how clean the farm is. Just let us know before you visit."
       }
     },
     "more": {

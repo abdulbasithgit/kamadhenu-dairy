@@ -11,18 +11,18 @@ import { withBasePath } from "@/lib/basePath";
 
 /**
  * How the farm started and the family behind it.
- * Text: about.story.paragraphs in the JSON files. While that list is empty,
+ * Text: about.story.sections (title + text) in the JSON files. While that list is empty,
  * one tidy "Our story is coming soon" line is shown instead.
  * The founding year appears only when site.foundedYear is set.
  */
 export async function OurStory() {
   const { t } = await getI18n();
   const copy = t.about.story;
-  const paragraphs: string[] = copy.paragraphs;
+  const sections: { title: string; text: string }[] = copy.sections;
   return (
     <Section
       labelledBy="story-title"
-      containerClassName="grid items-center gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-14"
+      containerClassName="grid items-start gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-14"
     >
       <FadeIn>
         <SectionHeading
@@ -36,10 +36,13 @@ export async function OurStory() {
             {format(copy.since, { year: site.foundedYear })}
           </p>
         )}
-        {paragraphs.length > 0 ? (
-          <div className="mt-6 space-y-4 text-body text-ink-muted ta:text-base">
-            {paragraphs.map((p) => (
-              <p key={p}>{p}</p>
+        {sections.length > 0 ? (
+          <div className="mt-6 space-y-6">
+            {sections.map((s) => (
+              <div key={s.title}>
+                <h3 className="text-card ta:text-lg">{s.title}</h3>
+                <p className="mt-2 text-body text-ink-muted ta:text-base">{s.text}</p>
+              </div>
             ))}
           </div>
         ) : (

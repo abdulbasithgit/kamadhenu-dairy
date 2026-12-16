@@ -9,7 +9,7 @@ import { faqItems } from "@/data/faq";
 import { site } from "@/data/site";
 import { isLocale, localizedHref } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionary";
-import { format, formatTimeRange } from "@/i18n/format";
+import { format } from "@/i18n/format";
 import { whatsappHref } from "@/lib/contact";
 import { faqJsonLd } from "@/lib/jsonLd";
 import { pageMetadata, pageTitle } from "@/lib/seo";
@@ -34,14 +34,15 @@ export default async function FaqPage({ params }: PageProps<"/[locale]/faq">) {
   const t = getDictionary(locale);
   const copy = t.faq;
   const { from, to } = site.hours.delivery;
-  const time = formatTimeRange(locale, from, to);
+  // "05:30" → "5:30" (the answer itself says it is the morning)
+  const clock = (hhmm: string) => hhmm.replace(/^0/, "");
   const items = faqItems
     // The delivery-time question is hidden until site.ts has the times
-    .filter((id) => time || !copy.items[id].answer.includes("{time}"))
+    .filter((id) => (from && to) || !copy.items[id].answer.includes("{from}"))
     .map((id) => ({
       id,
       question: copy.items[id].question,
-      answer: format(copy.items[id].answer, { area: site.serviceArea[locale], time }),
+      answer: format(copy.items[id].answer, { from: clock(from), to: clock(to) }),
     }));
 
   return (

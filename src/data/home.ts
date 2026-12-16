@@ -20,10 +20,10 @@ export const heroSlides: { id: keyof Dictionary["hero"]["slides"]; image?: Image
 export const brandIntroImage: Image | undefined = undefined;
 
 export const promises: { id: keyof Dictionary["promise"]["items"]; icon: IconName }[] = [
-  { id: "nativeBreed", icon: "cow" }, // TODO: name the breed(s) in the text – only if true
-  { id: "noPreservatives", icon: "leaf" },
-  { id: "fresh", icon: "clock" },
-  { id: "glass", icon: "bottle" },
+  { id: "pure", icon: "drop" },
+  { id: "hygiene", icon: "snowflake" },
+  { id: "morning", icon: "sunrise" },
+  { id: "visit", icon: "cow" },
 ];
 
 export const ethos: { id: keyof Dictionary["ethos"]["items"]; icon: IconName }[] = [
