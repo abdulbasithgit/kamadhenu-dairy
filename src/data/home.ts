@@ -42,6 +42,14 @@ export const subscriptionSteps: {
   { id: "pay", icon: "wallet" }, // TODO: confirm payment terms in the text
 ];
 
+/** Services, from the client's text */
+export const services: { id: keyof Dictionary["services"]["items"]; icon: IconName }[] = [
+  { id: "bottles", icon: "bottle" },
+  { id: "subscription", icon: "calendar" },
+  { id: "events", icon: "diya" },
+  { id: "business", icon: "store" },
+];
+
 export interface Stat {
   id: keyof Dictionary["stats"]["items"];
   value: number;

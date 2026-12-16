@@ -79,3 +79,16 @@ export function localBusinessJsonLd(locale: Locale, description: string) {
     sameAs: Object.values(site.social),
   });
 }
+
+/** schema.org FAQPage – the same questions and answers the page shows */
+export function faqJsonLd(items: { question: string; answer: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map(({ question, answer }) => ({
+      "@type": "Question",
+      name: question,
+      acceptedAnswer: { "@type": "Answer", text: answer },
+    })),
+  };
+}

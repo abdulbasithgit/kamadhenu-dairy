@@ -40,6 +40,7 @@ const PAGES = [
       "promise",
       "products",
       "how",
+      "services",
       "stats",
       "reviews",
       "certs",
@@ -52,6 +53,7 @@ const PAGES = [
   ["About", ["about"]],
   ["Our Farm", ["farm"]],
   ["Contact", ["contact"]],
+  ["FAQ", ["faq"]],
   ["Coming soon, 404 and language redirect", ["comingSoon", "notFound", "redirect"]],
 ];
 const pageOf = new Map(

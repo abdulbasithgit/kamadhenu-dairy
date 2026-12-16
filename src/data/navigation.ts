@@ -28,7 +28,6 @@ export const comingSoonPages: { slug: string; key: keyof Dictionary["nav"] }[] =
   { slug: "products", key: "products" },
   { slug: "subscribe", key: "subscribe" },
   { slug: "recipes", key: "recipes" },
-  { slug: "faq", key: "faq" },
 ];
 
 /** Paths of pages that really exist (menu + footer pages that aren't "coming soon") */

@@ -337,3 +337,24 @@ export function PailIcon(props: IconProps) {
     </Svg>
   );
 }
+
+/** Shop – supply to tea shops, hotels and bakeries */
+export function StoreIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M4,10.5v10h16v-10" />
+      <path d="M4.5,3.5h15L21,9H3z" />
+      <path d="M3,9a3,3 0 0 0 6,0a3,3 0 0 0 6,0a3,3 0 0 0 6,0" />
+      <path d="M9.5,20.5v-5h5v5" />
+    </Svg>
+  );
+}
+
+/** Open / close marker for the FAQ */
+export function ChevronDownIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M5,9l7,7l7-7" />
+    </Svg>
+  );
+}

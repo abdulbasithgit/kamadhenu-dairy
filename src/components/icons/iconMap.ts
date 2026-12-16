@@ -13,6 +13,7 @@ import {
   ShieldCheckIcon,
   SnowflakeIcon,
   StethoscopeIcon,
+  StoreIcon,
   SunriseIcon,
   WalletIcon,
 } from "./index";
@@ -32,6 +33,7 @@ export const iconMap = {
   shield: ShieldCheckIcon,
   snowflake: SnowflakeIcon,
   stethoscope: StethoscopeIcon,
+  store: StoreIcon,
   sunrise: SunriseIcon,
   wallet: WalletIcon,
 } satisfies Record<string, ComponentType<SVGProps<SVGSVGElement> & { size?: number }>>;

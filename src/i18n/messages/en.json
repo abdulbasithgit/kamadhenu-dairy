@@ -65,7 +65,9 @@
     "enquire": "Hello, I would like to enquire about {product} ({size}).",
     "pincode": "Hello, do you deliver to pincode {pincode}? Please let me know when you do.",
     "float": "Chat with us",
-    "floatLabel": "Chat with us on WhatsApp (opens in a new tab)"
+    "floatLabel": "Chat with us on WhatsApp (opens in a new tab)",
+    "service": "Hello, I would like to know more about: {service}.",
+    "question": "Hello Sri Chettinadu Kamadhenu Dairy Farm, I have a question."
   },
   "footer": {
     "quickLinks": "Quick links",
@@ -233,6 +235,31 @@
         "text": "One simple bill at the end of the month. No advance needed."
       }
     }
+  },
+  "services": {
+    "eyebrow": "Our services",
+    "title": "Milk for homes, functions and shops",
+    "intro": "From one bottle a day to a big order for a wedding, just ask us.",
+    "items": {
+      "bottles": {
+        "title": "Glass bottle delivery",
+        "text": "Milk in cleaned, reusable glass bottles, brought to your doorstep every morning."
+      },
+      "subscription": {
+        "title": "Flexible subscription",
+        "text": "Take 500 ml, 1 litre or more a day. Change the quantity when you need to, and pause delivery while you travel."
+      },
+      "events": {
+        "title": "Bulk orders for functions",
+        "text": "Milk, curd, buttermilk and ghee for weddings, ear-piercing ceremonies, housewarmings and temple festivals, delivered on time."
+      },
+      "business": {
+        "title": "Supply for shops and hotels",
+        "text": "Daily milk and dairy products at wholesale rates for tea shops, hotels, bakeries and sweet shops in and around {area}."
+      }
+    },
+    "ask": "Ask on WhatsApp",
+    "askLabel": "Ask about {service} on WhatsApp (opens in a new tab)"
   },
   "stats": {
     "title": "Our farm in numbers",
@@ -618,6 +645,60 @@
       "title": "How to reach the farm",
       "frameTitle": "Map showing the location of Sri Chettinadu Kamadhenu Dairy Farm",
       "directions": "Get directions"
+    }
+  },
+  "faq": {
+    "meta": {
+      "title": "Questions and answers",
+      "description": "Delivery times, areas, quantities, pausing your milk, bulk orders and farm visits – answers from Sri Chettinadu Kamadhenu Dairy Farm."
+    },
+    "hero": {
+      "eyebrow": "FAQ",
+      "title": "Questions people ask us",
+      "lead": "Short answers about our milk, delivery and farm. Can't find yours? Just ask us."
+    },
+    "items": {
+      "different": {
+        "question": "How is your milk different from packet milk?",
+        "answer": "It comes straight from our farm to your home within hours of milking. We add no water, milk powder or preservatives."
+      },
+      "order": {
+        "question": "How do I order?",
+        "answer": "Message us on WhatsApp or call us. Tell us what you need, how much, and where you live, and we will take it from there."
+      },
+      "areas": {
+        "question": "Where do you deliver?",
+        "answer": "We deliver in and around {area}. Send us your pincode on WhatsApp and we will tell you if we reach your street."
+      },
+      "time": {
+        "question": "What time will the milk arrive?",
+        "answer": "Every morning, {time}."
+      },
+      "quantity": {
+        "question": "How much milk can I order, and how often?",
+        "answer": "You can take 500 ml, 1 litre or more, every day or on alternate days. You can change the quantity later."
+      },
+      "pause": {
+        "question": "Can I pause delivery when I am away?",
+        "answer": "Yes. Send us a WhatsApp message by the night before, and we will stop delivery for the days you are away."
+      },
+      "bottles": {
+        "question": "Are the glass bottles reused?",
+        "answer": "Yes. Our milk bottles are reusable, and we clean them before using them again."
+      },
+      "bulk": {
+        "question": "Do you take bulk orders?",
+        "answer": "Yes. We supply milk, curd, buttermilk and ghee for weddings and other functions, and make regular deliveries to tea shops, hotels, bakeries and sweet shops."
+      },
+      "visit": {
+        "question": "Can I visit the farm?",
+        "answer": "Yes, you are welcome to see our cows and how we care for them. Please let us know before you come."
+      }
+    },
+    "more": {
+      "title": "Still have a question?",
+      "text": "Send us a message and we will be happy to help.",
+      "ask": "Ask on WhatsApp"
     }
   },
   "comingSoon": {

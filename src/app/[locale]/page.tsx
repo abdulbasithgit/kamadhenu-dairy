@@ -8,6 +8,7 @@ import { HeroCarousel } from "@/components/sections/home/HeroCarousel";
 import { HowItWorks } from "@/components/sections/home/HowItWorks";
 import { OurEthos } from "@/components/sections/home/OurEthos";
 import { OurPromise } from "@/components/sections/home/OurPromise";
+import { Services } from "@/components/sections/home/Services";
 import { Stats } from "@/components/sections/home/Stats";
 import { Testimonials } from "@/components/sections/home/Testimonials";
 import { JsonLd } from "@/components/JsonLd";
@@ -52,6 +53,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <OurEthos />
       <FeaturedProducts />
       <HowItWorks />
+      <Services />
       <Stats />
       <FarmGallery />
       <Testimonials />
